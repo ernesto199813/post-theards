@@ -1,32 +1,5 @@
 [
   {
-    "fecha": "2026-10-30T13:18-04:00",
-    "tema": "gestion",
-    "post_id": "17938490544404852",
-    "reply_id": "18179378476453901",
-    "video": null,
-    "vistas": [
-      "app_nuevo_movimiento",
-      "app_inicio_gestion"
-    ],
-    "rangos": [
-      null,
-      null
-    ],
-    "estilo": "dark",
-    "idea": null,
-    "texto": "Cobras en USDT, bolívares y efectivo, y al final del mes no sabes a dónde se fue todo.\n\nCon una cuenta gratis en Cotizados, en Inicio ves el balance del mes con tus ingresos y gastos. Anotas cada movimiento eligiendo la moneda y la app te muestra su equivalente en bolívares, detallando si vino de un sueldo o una venta. Mientras el dólar BCV va por 889,26 Bs, el euro BCV en 992,80 Bs y el USDT en Binance P2P roza los 1.005,71 Bs.\n\n¿Llevas tus cuentas en una libreta o en alguna app?",
-    "stats": {
-      "views": 522,
-      "likes": 1,
-      "replies": 0,
-      "reposts": 0,
-      "quotes": 0,
-      "shares": 1
-    },
-    "stats_fecha": "2026-11-13T13:17-04:00"
-  },
-  {
     "fecha": "2026-10-30T19:48-04:00",
     "tema": "brecha",
     "post_id": "18146306791595935",
@@ -2581,7 +2554,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-16T23:33-04:00",
@@ -2603,7 +2576,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-17T08:48-04:00",
@@ -2625,7 +2598,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-17T13:24-04:00",
@@ -2647,7 +2620,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-17T22:18-04:00",
@@ -2669,7 +2642,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-18T08:48-04:00",
@@ -2691,7 +2664,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-18T13:55-04:00",
@@ -2713,7 +2686,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-18T22:18-04:00",
@@ -2735,7 +2708,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-19T08:48-04:00",
@@ -2757,7 +2730,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-19T13:19-04:00",
@@ -2779,7 +2752,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-19T22:18-04:00",
@@ -2801,7 +2774,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-20T08:48-04:00",
@@ -2823,7 +2796,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-20T13:18-04:00",
@@ -2845,7 +2818,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-20T22:18-04:00",
@@ -2867,7 +2840,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-21T08:48-04:00",
@@ -2889,7 +2862,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-21T13:55-04:00",
@@ -2911,7 +2884,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-21T22:19-04:00",
@@ -2939,7 +2912,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-22T11:04-04:00",
@@ -2961,7 +2934,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-22T16:56-04:00",
@@ -2983,7 +2956,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-22T22:18-04:00",
@@ -3005,7 +2978,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-23T08:48-04:00",
@@ -3027,7 +3000,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-23T13:18-04:00",
@@ -3049,7 +3022,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-23T22:19-04:00",
@@ -3077,7 +3050,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-24T08:48-04:00",
@@ -3099,7 +3072,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-24T16:53-04:00",
@@ -3121,7 +3094,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-24T22:18-04:00",
@@ -3147,7 +3120,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-25T08:48-04:00",
@@ -3169,7 +3142,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-25T13:18-04:00",
@@ -3191,7 +3164,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-25T22:18-04:00",
@@ -3213,7 +3186,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-26T10:11-04:00",
@@ -3235,7 +3208,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-26T14:51-04:00",
@@ -3257,7 +3230,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-26T22:18-04:00",
@@ -3279,7 +3252,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-27T08:48-04:00",
@@ -3305,7 +3278,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-27T13:18-04:00",
@@ -3327,7 +3300,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-27T22:18-04:00",
@@ -3349,7 +3322,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-28T13:16-04:00",
@@ -3371,7 +3344,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-28T21:08-04:00",
@@ -3393,7 +3366,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-29T08:48-04:00",
@@ -3415,7 +3388,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-29T13:19-04:00",
@@ -3437,7 +3410,7 @@
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-29T22:19-04:00",
@@ -3458,14 +3431,14 @@
     "noticia_url": null,
     "texto": "Me pasé la noche arreglando el desorden en la calculadora.\n\nAhora puedes armar tu propia tasa libre sin que se te borren los campos y con las monedas repartidas para no volverte loco buscando. \n\n¿Qué tal te va con los cálculos cuando pagas?\n\n💵 Euro 1.014,43 Bs",
     "stats": {
-      "views": 67,
+      "views": 69,
       "likes": 0,
       "replies": 0,
       "reposts": 0,
       "quotes": 0,
       "shares": 0
     },
-    "stats_fecha": "2026-12-30T08:47-04:00"
+    "stats_fecha": "2026-12-30T14:03-04:00"
   },
   {
     "fecha": "2026-12-30T08:48-04:00",
@@ -3478,6 +3451,28 @@
     "estilo": "light",
     "idea": null,
     "noticia_url": null,
-    "texto": "Abrí la aplicación del banco y vi que el oficial se movió medio medio.\n\nSon pequeñas variaciones que al final del mes suman en lo que uno gasta para resolver el día.\n\n¿Tú revisas el banco antes de salir a pagar?\n\n💵 Euro 1.014,43 Bs"
+    "texto": "Abrí la aplicación del banco y vi que el oficial se movió medio medio.\n\nSon pequeñas variaciones que al final del mes suman en lo que uno gasta para resolver el día.\n\n¿Tú revisas el banco antes de salir a pagar?\n\n💵 Euro 1.014,43 Bs",
+    "stats": {
+      "views": 27,
+      "likes": 0,
+      "replies": 0,
+      "reposts": 0,
+      "quotes": 0,
+      "shares": 0
+    },
+    "stats_fecha": "2026-12-30T14:03-04:00"
+  },
+  {
+    "fecha": "2026-12-30T14:04-04:00",
+    "tema": "economia_mundial",
+    "post_id": "18111525305573597",
+    "reply_id": null,
+    "video": null,
+    "vistas": [],
+    "rangos": [],
+    "estilo": "dark",
+    "idea": null,
+    "noticia_url": "https://es.investing.com/news/economy-news/la-bolsa-hoy-ibex-35-euro-dolar-ipc-actas-del-fomc-cuba-y--bonos-de-eeuu-3975823",
+    "texto": "La bolsa y el IPC de EE. UU. marcan el pulso de la bolsa hoy.\n\nEntre actas del FOMC y bonos, los mercados andan movidos según Investing.com, y eso suele sacudir el valor del dólar y los movimientos del petróleo que terminan pesando en las importaciones. \n\nLo tengo todo anotado en Cotizados para ver cómo se mueven las tasas.\n\n¿Sigues la bolsa?\n\n💵 Euro 1.014,43 Bs"
   }
 ]
